@@ -42,7 +42,7 @@ router.get('/:username', (req, res) => {
         if (results.length === 0) {
             return res.status(404).json({ message: 'utente non trovato' });
         }
-        res.json({password: results[0].password});
+        return res.status(200).json({message: "utente esistente"})
     })
 })
 router.post('/', (req, res) => {
@@ -88,5 +88,6 @@ router.delete('/:id', (req, res) => {
         res.json({ message: 'Utente eliminato', id });
     });
 });
+
 
 module.exports = router;
