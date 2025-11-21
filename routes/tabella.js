@@ -7,8 +7,6 @@ router.get('/', (req, res) => {
     const area = req.query.area;
     const livello = req.query.livello;
 
-    console.log("AREA:", area);
-    console.log("LIVELLO:", livello);
 
     if (!area || !livello) {
         return res.status(400).json({ message: "area o livello non trovato" });
@@ -20,7 +18,6 @@ router.get('/', (req, res) => {
             return res.status(500).json({ message : "Errore query database" });
         }
 
-        console.log("Risultati:", results);
 
         if (!results || results.length === 0) {
             return res.status(404).json({ message: "Nessun record trovato" });

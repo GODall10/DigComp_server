@@ -1,2 +1,2 @@
 ### POST request per login
-GET localhost:3000/tabella/sbagliate/1
+GET localhost:3000/tabella/domanda/1
